@@ -1,0 +1,7 @@
+<resources>
+    <color name="colorPrimary">#0D6EFD</color>
+    <color name="colorPrimaryVariant">#0A58CA</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#1F2937</color>
+</resources>
